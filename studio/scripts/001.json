@@ -1,0 +1,99 @@
+{
+ "slug": "001-coffee-machine",
+ "title": "The coffee machine has a meeting policy",
+ "set": "office",
+ "setOpt": {},
+ "extra": {},
+ "tempo": 104,
+ "cast": [
+  {
+   "id": "boss",
+   "x": 290,
+   "mood": "smug",
+   "do": "hips"
+  },
+  {
+   "id": "greg",
+   "x": 800,
+   "mood": "happy"
+  }
+ ],
+ "lines": [
+  {
+   "who": "greg",
+   "text": "Good morning! I just need one coffee.",
+   "mood": "happy",
+   "do": "wave",
+   "shot": "med",
+   "ev": [
+    {
+     "type": "hook",
+     "text": "The coffee machine is \"down\"",
+     "d": 2.9
+    }
+   ]
+  },
+  {
+   "who": "boss",
+   "text": "The machine is down until further notice.",
+   "mood": "smug",
+   "do": "palm",
+   "shot": "med"
+  },
+  {
+   "who": "greg",
+   "text": "Down? I heard it running a minute ago!",
+   "mood": "shocked",
+   "do": "self",
+   "shot": "cu"
+  },
+  {
+   "who": "boss",
+   "text": "That was the last cup. I had it.",
+   "mood": "normal",
+   "do": "count",
+   "shot": "all",
+   "gap": 0.25
+  },
+  {
+   "who": "greg",
+   "text": "You drink tea!",
+   "mood": "angry",
+   "do": "point",
+   "shot": "med"
+  },
+  {
+   "who": "boss",
+   "text": "I was being a team player.",
+   "mood": "smug",
+   "do": "hips",
+   "shot": "cu",
+   "gap": 0.3
+  },
+  {
+   "who": "greg",
+   "text": "I'm going back to bed.",
+   "mood": "dead",
+   "do": "facepalm",
+   "shot": "all",
+   "ev": [
+    {
+     "type": "ask",
+     "text": "What breaks first in your office?",
+     "d": 9,
+     "sfx": "thud"
+    }
+   ]
+  }
+ ],
+ "desc": "Our coffee machine is down until further notice. What is the first thing to break in your office?",
+ "tags": [
+  "work",
+  "office",
+  "coffee",
+  "relatable",
+  "comedy",
+  "animation",
+  "shorts"
+ ]
+}

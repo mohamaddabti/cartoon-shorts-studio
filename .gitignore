@@ -1,0 +1,26 @@
+# Private: keys, logins and your own voice. Never commit these.
+.env
+.env.*
+!.env.example
+client_secret*.json
+token*.json
+*.pickle
+my_voices/*
+!my_voices/README.txt
+
+# Made by the program
+.venv/
+__pycache__/
+ideas.json
+schedule.json
+videos/*
+!videos/000-example/
+videos/000-example/*
+!videos/000-example/script.json
+# Finished videos
+studio/lab/*
+!studio/lab/.gitkeep
+studio/models/
+studio/videos/
+music/*
+!music/README.txt

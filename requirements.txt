@@ -1,0 +1,12 @@
+# Enough to write scripts, draw videos and upload them. No graphics card needed.
+anthropic
+python-dotenv
+Pillow
+numpy
+sounddevice
+faster-whisper
+av<19          # faster-whisper 1.2 crashes with av 19
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+tzdata

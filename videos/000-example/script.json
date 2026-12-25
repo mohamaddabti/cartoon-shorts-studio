@@ -1,0 +1,176 @@
+{
+  "topic": "Party at 22 vs 32",
+  "category": "social",
+  "place": "home",
+  "premise": "Age 22 vs age 32 at a party that starts at 10 PM: arriving at midnight vs it being past bedtime, chips for dinner vs a packed salad and water, recovering in an hour vs a back that filed a complaint.",
+  "scenes": [
+    {
+      "type": "pov",
+      "tag": "POV",
+      "text": "A friend texts: \"Party tonight, starts at 10!\"",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "A friend just invited him to a party. It starts at ten.",
+          "how": "upbeat, then ominous",
+          "pause_before": 0.0,
+          "fx": ""
+        }
+      ],
+      "mood": "nervous",
+      "highlight": [
+        "starts at 10!"
+      ],
+      "clock": "8:30"
+    },
+    {
+      "type": "split",
+      "lines": [
+        {
+          "who": "me",
+          "text": "Ten? Perfect. I'll show up around midnight.",
+          "how": "hyped, hair flip",
+          "pause_before": 0.0,
+          "fx": "",
+          "side": "left"
+        },
+        {
+          "who": "me",
+          "text": "Ten at night? That's past my bedtime.",
+          "how": "horrified, already in pajamas",
+          "pause_before": 0.0,
+          "fx": "",
+          "side": "right"
+        }
+      ],
+      "left": {
+        "title": "AGE 22",
+        "text": "Arrives at midnight",
+        "mood": "happy",
+        "color": "green"
+      },
+      "right": {
+        "title": "AGE 32",
+        "text": "Asleep by 9:30",
+        "mood": "shocked",
+        "color": "purple",
+        "place": "bedroom"
+      }
+    },
+    {
+      "type": "split",
+      "lines": [
+        {
+          "who": "me",
+          "text": "Dinner? I'll just eat chips at the party.",
+          "how": "carefree, shrugging",
+          "pause_before": 0.0,
+          "fx": "",
+          "side": "left"
+        },
+        {
+          "who": "me",
+          "text": "I packed a salad and my own water.",
+          "how": "proud, holding a bag",
+          "pause_before": 0.0,
+          "fx": "",
+          "side": "right"
+        }
+      ],
+      "left": {
+        "title": "AGE 22",
+        "text": "Dinner: party chips",
+        "mood": "smug",
+        "color": "green"
+      },
+      "right": {
+        "title": "AGE 32",
+        "text": "Brings a salad",
+        "mood": "smug",
+        "color": "purple",
+        "place": "kitchen"
+      }
+    },
+    {
+      "type": "split",
+      "lines": [
+        {
+          "who": "me",
+          "text": "Next morning? I feel amazing. Let's go again!",
+          "how": "bouncing, way too energetic",
+          "pause_before": 0.0,
+          "fx": "",
+          "side": "left"
+        },
+        {
+          "who": "me",
+          "text": "I danced once. My back filed a complaint.",
+          "how": "groaning, holding his back",
+          "pause_before": 0.0,
+          "fx": "",
+          "side": "right"
+        }
+      ],
+      "left": {
+        "title": "AGE 22",
+        "text": "Recovery: 1 hour",
+        "mood": "happy",
+        "color": "green"
+      },
+      "right": {
+        "title": "AGE 32",
+        "text": "Recovery: 3 days",
+        "mood": "dead",
+        "color": "purple",
+        "place": "bedroom"
+      },
+      "stamp": "OUCH"
+    },
+    {
+      "type": "punch",
+      "text": "Age 32: home by 10, tired until Thursday.",
+      "cast": [
+        "me"
+      ],
+      "mood": "dead",
+      "cta": "Follow for more",
+      "lines": []
+    }
+  ],
+  "package": {
+    "titles": [
+      "Me at a party: age 22 vs age 32",
+      "Party starts at 10? That's past my bedtime",
+      "I danced once. My back filed a complaint.",
+      "Age 22 vs 32: party edition"
+    ],
+    "best": 0,
+    "hook": "At 22, you show up at midnight. At 32, you bring a salad.",
+    "tags": [
+      "age 22 vs 32",
+      "getting older",
+      "party",
+      "millennial humor",
+      "relatable",
+      "30s",
+      "then vs now",
+      "adulting",
+      "funny shorts",
+      "animated comedy",
+      "bedtime",
+      "getting old"
+    ],
+    "hashtags": [
+      "#shorts",
+      "#relatable",
+      "#gettingolder",
+      "#30s"
+    ],
+    "social_caption": "22: arrives at midnight. 32: asleep by 9:30 with a packed salad. Which one are you? 🎉 #relatable #gettingolder #30s #funny #adulting",
+    "pinned_comment": "What age did YOUR bedtime start winning? 👇",
+    "cover_text": "22 VS 32",
+    "thumb_word": "32",
+    "thumb_mood": "dead"
+  },
+  "title": "Me at a party: age 22 vs age 32"
+}

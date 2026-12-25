@@ -1,0 +1,10 @@
+# 001|coffee-machine|The coffee machine has a meeting policy|office||104|Our coffee machine is down until further notice. What is the first thing to break in your office?|work,office,coffee,relatable
+C boss 290 smug hips
+C greg 800 happy
+greg happy wave med|Good morning! I just need one coffee.|hook=The coffee machine is "down"
+boss smug palm med|The machine is down until further notice.
+greg shocked self cu|Down? I heard it running a minute ago!
+boss normal count all|That was the last cup. I had it.|gap=.25
+greg angry point med|You drink tea!
+boss smug hips cu|I was being a team player.|gap=.3
+greg dead facepalm all|I'm going back to bed.|ask=What breaks first in your office?

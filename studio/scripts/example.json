@@ -1,0 +1,204 @@
+{
+ "slug": "studio-example",
+ "title": "My wallet wants a break from me",
+ "set": "living",
+ "setOpt": {
+  "night": 1
+ },
+ "tempo": 104,
+ "cast": [
+  {
+   "id": "wallet",
+   "x": 300,
+   "y": -330,
+   "s": 1.18,
+   "stand": 1,
+   "mood": "sad"
+  },
+  {
+   "id": "greg",
+   "x": 790,
+   "mood": "happy",
+   "do": "hold",
+   "prop": "phone"
+  }
+ ],
+ "lines": [
+  {
+   "who": "wallet",
+   "text": "We need to talk.",
+   "mood": "plead",
+   "do": "heart",
+   "shot": "med",
+   "ev": [
+    {
+     "type": "hook",
+     "text": "My wallet wants a break",
+     "d": 2.6
+    }
+   ]
+  },
+  {
+   "who": "greg",
+   "text": "Right now? I'm ordering tacos.",
+   "mood": "happy",
+   "do": "hold",
+   "shot": "all"
+  },
+  {
+   "who": "wallet",
+   "text": "That is what we need to talk about.",
+   "mood": "dead",
+   "do": "crossed",
+   "shot": "cu",
+   "react": {
+    "greg": {
+     "mood": "shocked"
+    }
+   }
+  },
+  {
+   "who": "greg",
+   "text": "It's one order!",
+   "mood": "annoyed",
+   "do": "hold",
+   "shot": "med"
+  },
+  {
+   "who": "wallet",
+   "text": "It's the fourth one. This week. It's Tuesday!",
+   "mood": "angry",
+   "do": "point>up",
+   "shot": "all",
+   "react": {
+    "greg": {
+     "mood": "nervous"
+    }
+   },
+   "ev": [
+    {
+     "type": "list",
+     "title": "THIS WEEK",
+     "rows": [
+      [
+       "Mon, lunch",
+       "$24"
+      ],
+      [
+       "Mon, dinner",
+       "$31"
+      ],
+      [
+       "Mon, 11 PM",
+       "$22"
+      ],
+      [
+       "Tue (now)",
+       "$26"
+      ]
+     ],
+     "step": 0.45,
+     "d": 4.2,
+     "sfx": "cash"
+    }
+   ]
+  },
+  {
+   "who": "greg",
+   "text": "Okay, but the delivery was free.",
+   "mood": "smug",
+   "do": "hold",
+   "shot": "cu"
+  },
+  {
+   "who": "wallet",
+   "text": "Free? The tacos cost nine dollars. You paid twenty-six!",
+   "mood": "shocked",
+   "do": "up>palms",
+   "shot": "med",
+   "react": {
+    "greg": {
+     "mood": "nervous"
+    }
+   },
+   "ev": [
+    {
+     "type": "num",
+     "text": "$26",
+     "sub": "for $9 tacos",
+     "at": 0.62,
+     "d": 2.3,
+     "shake": 1,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "who": "greg",
+   "text": "So, you're leaving me?",
+   "mood": "sad",
+   "do": "plead",
+   "prop": null,
+   "shot": "cu",
+   "gap": 0.35
+  },
+  {
+   "who": "wallet",
+   "text": "With what money? I can't even afford the bus.",
+   "mood": "sad",
+   "do": "palms",
+   "shot": "med"
+  },
+  {
+   "who": "wallet",
+   "text": "Did you at least get the guacamole?",
+   "mood": "plead",
+   "do": "chin",
+   "shot": "all",
+   "gap": 0.7,
+   "react": {
+    "greg": {
+     "mood": "nervous",
+     "do": "self"
+    }
+   },
+   "take": 1
+  },
+  {
+   "who": "greg",
+   "text": "It was four dollars extra.",
+   "mood": "nervous",
+   "do": "shrug",
+   "shot": "cu"
+  },
+  {
+   "who": "wallet",
+   "text": "We need to talk!",
+   "mood": "angry",
+   "do": "point",
+   "shot": "all",
+   "ev": [
+    {
+     "type": "vote",
+     "q": "WHO'S RIGHT?",
+     "a": "GREG",
+     "b": "WALLET",
+     "cb": "#b0642f",
+     "d": 9,
+     "shake": 1,
+     "sfx": "thud"
+    }
+   ]
+  }
+ ],
+ "desc": "My wallet sat me down for a serious talk. It was about the tacos. Whose side are you on, Greg's or the wallet's? Tell me what your wallet would say about this week.",
+ "tags": [
+  "money",
+  "budget",
+  "fooddelivery",
+  "relatable",
+  "comedy",
+  "animation",
+  "shorts"
+ ]
+}
